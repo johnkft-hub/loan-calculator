@@ -1,0 +1,74 @@
+{
+  "updated": "2026-05",
+  "macro": {
+    "base_rate": {
+      "label": "한국은행 기준금리",
+      "value": 2.50,
+      "sub": "2026.02 결정",
+      "trend": "flat",
+      "trend_text": "▶ 동결 기조 유지"
+    },
+    "cofix": {
+      "label": "코픽스 (신규취급액)",
+      "value": 3.42,
+      "sub": "2026.04 기준",
+      "trend": "up",
+      "trend_text": "▲ 전월比 +0.03%p"
+    },
+    "bond5": {
+      "label": "5년 금융채 AAA",
+      "value": 3.68,
+      "sub": "고정금리 산출 기준",
+      "trend": "up",
+      "trend_text": "▲ 상승 압력 지속"
+    },
+    "bank5": {
+      "label": "은행채 5년 AA-",
+      "value": 3.75,
+      "sub": "은행 조달 기준",
+      "trend": "up",
+      "trend_text": "▲ 전월比 +0.05%p"
+    }
+  },
+  "trends": [
+    {
+      "color": "red",
+      "text": "한은 기준금리 2.50% 동결 기조 유지 중이나, 은행채·금융채 금리는 상승 압력이 지속되며 대출금리를 밀어올리고 있습니다."
+    },
+    {
+      "color": "yellow",
+      "text": "스트레스 DSR 3단계(수도권 적용)로 실질 대출 한도 축소에 영향이 확대되고 있으며, 전보증수료 인상(4월~)이 가산금리에 반영되고 있습니다."
+    },
+    {
+      "color": "cyan",
+      "text": "수도권 중심 주택 거래 증가, 중도금 수요 확대로 주담대가 다시 증가세로 전환. 금융사 이익 관리 강화에 따라 여신 보수화 경향이 심화되고 있습니다."
+    },
+    {
+      "color": "green",
+      "text": "NH농협은행이 3종 대출 모두 5대 은행 중 최저 평균 금리를 유지. KB국민은행 신용대출이 가장 낮은 수준으로, 은행별 금리 차이가 최대 0.32%p까지 벌어집니다."
+    }
+  ],
+  "banks": {
+    "mortgage": [
+      { "bank": "KB국민", "color": "#FFBC00", "avg": 4.15, "min": 3.88, "max": 5.10, "trend": "up",   "delta": "+0.05" },
+      { "bank": "신한",   "color": "#0046FF", "avg": 4.22, "min": 3.95, "max": 5.25, "trend": "up",   "delta": "+0.07" },
+      { "bank": "하나",   "color": "#009b6c", "avg": 4.18, "min": 3.90, "max": 5.20, "trend": "flat", "delta": "±0.00" },
+      { "bank": "우리",   "color": "#0070C0", "avg": 4.28, "min": 4.00, "max": 5.35, "trend": "up",   "delta": "+0.08" },
+      { "bank": "NH농협", "color": "#00863c", "avg": 4.10, "min": 3.80, "max": 5.05, "trend": "dn",   "delta": "-0.03" }
+    ],
+    "jeonse": [
+      { "bank": "KB국민", "color": "#FFBC00", "avg": 3.82, "min": 3.50, "max": 4.60, "trend": "flat", "delta": "±0.00" },
+      { "bank": "신한",   "color": "#0046FF", "avg": 3.91, "min": 3.55, "max": 4.70, "trend": "up",   "delta": "+0.05" },
+      { "bank": "하나",   "color": "#009b6c", "avg": 3.88, "min": 3.52, "max": 4.65, "trend": "flat", "delta": "±0.00" },
+      { "bank": "우리",   "color": "#0070C0", "avg": 3.95, "min": 3.60, "max": 4.75, "trend": "up",   "delta": "+0.04" },
+      { "bank": "NH농협", "color": "#00863c", "avg": 3.78, "min": 3.45, "max": 4.55, "trend": "dn",   "delta": "-0.02" }
+    ],
+    "credit": [
+      { "bank": "KB국민", "color": "#FFBC00", "avg": 5.10, "min": 4.20, "max": 6.50, "trend": "dn",   "delta": "-0.05" },
+      { "bank": "신한",   "color": "#0046FF", "avg": 5.35, "min": 4.45, "max": 6.80, "trend": "up",   "delta": "+0.10" },
+      { "bank": "하나",   "color": "#009b6c", "avg": 5.42, "min": 4.50, "max": 6.90, "trend": "up",   "delta": "+0.08" },
+      { "bank": "우리",   "color": "#0070C0", "avg": 5.25, "min": 4.30, "max": 6.70, "trend": "flat", "delta": "±0.00" },
+      { "bank": "NH농협", "color": "#00863c", "avg": 5.18, "min": 4.25, "max": 6.60, "trend": "dn",   "delta": "-0.07" }
+    ]
+  }
+}
